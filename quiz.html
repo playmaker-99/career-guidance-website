@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>CareerHub</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="quiz.html">Explore Careers</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <div class="center-page">
+        <div class="card-box quiz-container">
+            <h2>🔍 Career Search Engine</h2>
+            <p>Describe your interests or skills:</p>
+            <input type="text" id="careerInput" placeholder="e.g., I love coding, helping people, business...">
+            <button onclick="searchCareer()">Search</button>
+            <div id="quizResult"></div>
+
+            <!-- AI Chatbot Section -->
+            <div class="chatbot-container">
+                <h3>🤖 AI Career Advisor</h3>
+                <div id="chatbox"></div>
+                <div class="chat-input-area">
+                    <input type="text" id="userMessage" placeholder="Ask me anything about careers...">
+                    <button onclick="sendMessage()">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
